@@ -1,0 +1,62 @@
+body{
+  margin: 0;
+  height: 100vh;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.social-btn{
+  position: relative;
+  font-size: 24px;
+  font-weight: 700;
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 30px;
+  transition: all 0.3s ease;
+  gap: 15px;
+  border: 2px solid #1877f2;
+  color: #1877f2;
+}
+
+.social-btn i{
+  position: relative;
+  z-index: 1;
+  font-size: 30px;
+}
+
+.social-btn span{
+  position: relative;
+  z-index: 1;
+  transition: letter-spacing 0.3s;
+}
+
+.social-btn::before{
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  z-index: 0;
+  background-color: #1877f2;
+  transition: width 0.5s ease-in-out;
+}
+
+.social-btn:hover{
+  color: #fff;
+  box-shadow: 0 0 30px #1877f2, 0  0 60px #1877f2, 0 0 120px #1877f2, 0 0 150px #1877f2;
+}
+
+.social-btn:hover span{
+  letter-spacing: 5px;
+}
+
+.social-btn:hover::before{
+  width: 100%;
+}
